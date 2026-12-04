@@ -1,101 +1,78 @@
+ <div align="center">
 
-<div align="center">
-
-<!-- HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:071426,50:0B3D63,100:00C2FF&text=DINESH%20RAJA%20S&fontColor=FFFFFF&fontSize=48&fontAlignY=48&desc=ENGINEERING%20INTELLIGENCE%20AT%20THE%20INTERSECTION%20OF%20AI%20%26%20HARDWARE&descSize=12&descAlignY=68&animation=fadeIn" />
-
-<!-- ANIMATED ROLE TRANSITION -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=00C2FF&center=true&vCenter=true&width=850&height=55&lines=Machine+Learning+%26+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;AI+Engineering+%26+Backend+Systems;FPGA+%7C+Digital+Design+%7C+RISC-V;Embedded+Systems+%7C+Edge+AI;Hardware-Software+Co-Design" />
+<img src="assets/github-banner.png" width="100%" alt="Dinesh Raja S - Engineering Banner"/>
 
 <br/>
 
-<a href="https://github.com/dineshraja-dr">
-  <img src="https://img.shields.io/badge/GitHub-dineshraja--dr-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/dineshraja-dr/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="https://leetcode.com/u/dineshraja-dr/">
-  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=00C2FF&center=true&vCenter=true&width=850&height=50&lines=Machine+Learning+%26+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;AI+Engineering+%26+Backend+Systems;FPGA+%7C+Digital+Design+%7C+RISC-V;Embedded+Systems+%7C+Edge+AI" alt="Role Transition"/>
+
+<br/>
+
+<a href="https://github.com/dineshraja-dr"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://www.linkedin.com/in/dineshraja-dr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+<a href="https://leetcode.com/u/dineshraja-dr/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 
 </div>
 
 ---
 
-## About
+## About Me
 
-ECE undergraduate focused on building intelligent systems through **AI, machine learning, backend engineering, and digital hardware**.
+ECE undergraduate interested in building intelligent systems at the intersection of **Artificial Intelligence, Software Engineering, and Digital Hardware**.
 
-Interested in developing practical AI applications, efficient inference systems, and hardware-software integrated solutions.
-
-- Exploring AI engineering, ML, DL, and Generative AI.
-- Building backend systems with Java and Spring Boot.
-- Working with FPGA, RISC-V, embedded systems, and Edge AI.
-- Interested in efficient AI deployment and intelligent hardware.
+- Exploring Machine Learning, Deep Learning, and Generative AI.
+- Developing AI-powered applications and backend systems.
+- Exploring FPGA, RISC-V, embedded systems, and Edge AI.
+- Interested in efficient AI inference and hardware-software co-design.
 
 ---
 
 ## Technical Skills
 
-### 01 — Programming Languages
-
+### 01. Programming Languages
 <p>
 <img src="https://skillicons.dev/icons?i=python,java,c,cpp" />
 </p>
 
 `Python` · `Java` · `C` · `C++` · `SQL`
 
-### 02 — AI, Machine Learning & Deep Learning
-
+### 02. AI, Machine Learning & Deep Learning
 <p>
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
 </p>
 
 `Machine Learning` · `Deep Learning` · `Neural Networks` · `Computer Vision` · `NLP` · `Scikit-learn` · `NumPy` · `Pandas` · `Matplotlib`
 
-### 03 — Generative AI & LLM Engineering
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi" />
-</p>
+### 03. Generative AI & LLM Engineering
 
 `Generative AI` · `LLMs` · `Prompt Engineering` · `RAG` · `AI Agents` · `LangChain` · `LlamaIndex` · `Hugging Face` · `FAISS` · `Vector Databases` · `Embeddings` · `Model Evaluation`
 
-### 04 — Backend Development & APIs
-
+### 04. Backend Development & APIs
 <p>
 <img src="https://skillicons.dev/icons?i=spring,fastapi,postman" />
 </p>
 
 `Spring Boot` · `FastAPI` · `REST APIs` · `Pydantic` · `Authentication` · `API Integration` · `Microservices Fundamentals`
 
-### 05 — Databases & Data Management
-
+### 05. Databases & Data Management
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis" />
 </p>
 
 `MySQL` · `PostgreSQL` · `SQLite` · `Redis` · `SQL` · `Database Design`
 
-### 06 — VLSI, FPGA & Digital Design
-
-<p>
-<img src="https://skillicons.dev/icons?i=verilog" />
-</p>
+### 06. VLSI, FPGA & Digital Design
 
 `Verilog` · `SystemVerilog Fundamentals` · `RTL Design` · `Digital Logic Design` · `FPGA Prototyping` · `Vivado` · `Icarus Verilog` · `GTKWave` · `RISC-V`
 
-### 07 — Embedded Systems & Edge AI
-
+### 07. Embedded Systems & Edge AI
 <p>
 <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
 </p>
 
 `Embedded C` · `ESP32` · `Microcontrollers` · `IoT` · `Firmware Development` · `Sensor Integration` · `Edge AI` · `Hardware-Software Integration`
 
-### 08 — Developer Tools & Platforms
-
+### 08. Developer Tools & Platforms
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,pycharm,anaconda" />
 </p>
@@ -106,18 +83,18 @@ Interested in developing practical AI applications, efficient inference systems,
 
 ## Featured Projects
 
-| Project | Description | Technologies |
+| Project | Overview | Technologies |
 |---|---|---|
-| **AI Firmware Runtime Monitor** | ML-based firmware runtime anomaly monitoring with RISC-V simulation | Python, ML, RISC-V, Renode |
+| **AI Firmware Runtime Monitor** | ML-based firmware runtime anomaly monitoring | Python, ML, RISC-V, Renode |
 | **FPGA AI Accelerator** | FPGA-based AI inference and digital hardware exploration | Verilog, FPGA, RISC-V |
-| **Predictive Maintenance System** | Sensor-driven predictive maintenance using machine learning | ESP32, Python, ML |
-| **YouTube Transcript Tutor** | AI-powered learning assistant using retrieval-augmented generation | Python, Streamlit, Gemini, FAISS |
-| **CatalogMind AI** | AI-assisted product catalog intelligence and structured data processing | Python, Gemini, Pydantic, SQLite |
+| **Predictive Maintenance System** | Sensor-driven predictive maintenance | ESP32, Python, ML |
+| **YouTube Transcript Tutor** | AI learning assistant using RAG | Python, Streamlit, Gemini, FAISS |
+| **CatalogMind AI** | AI-powered catalog intelligence and data processing | Python, Gemini, Pydantic, SQLite |
 
 <div align="center">
 
 <a href="https://github.com/dineshraja-dr?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_All_Repositories-00C2FF?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Explore_All_Projects-00C2FF?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
@@ -140,16 +117,6 @@ Interested in developing practical AI applications, efficient inference systems,
 
 ---
 
-## Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dineshraja-dr&bg_color=0D1117&color=00C2FF&line=00C2FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
-
-</div>
-
----
-
 ## GitHub Achievements
 
 <div align="center">
@@ -162,11 +129,9 @@ Interested in developing practical AI applications, efficient inference systems,
 
 <div align="center">
 
-### Build. Learn. Experiment. Engineer.
+### DESIGN • BUILD • INNOVATE
 
-*Exploring the convergence of Artificial Intelligence, Software Systems, and Intelligent Hardware.*
-
-<br/>
+*Learn. Solve. Build a better tomorrow.*
 
 <img src="https://komarev.com/ghpvc/?username=dineshraja-dr&label=PROFILE+VIEWS&color=00C2FF&style=flat-square" />
 
