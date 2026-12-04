@@ -101,13 +101,14 @@ ECE undergraduate interested in building intelligent systems at the intersection
 
 ---
 
+
 ## GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dineshraja-dr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2FF&icon_color=00C2FF&include_all_commits=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=dineshraja-dr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2FF&icon_color=00C2FF" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dineshraja-dr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2FF&langs_count=8" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dineshraja-dr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2FF&langs_count=8" />
 
 <br/>
 
@@ -117,15 +118,7 @@ ECE undergraduate interested in building intelligent systems at the intersection
 
 ---
 
-## GitHub Achievements
 
-<div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=dineshraja-dr&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" />
-
-</div>
-
----
 
 <div align="center">
 
